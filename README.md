@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi 👋, I'm Gaurav Marathe
 
-<!--
-**marathegaurav390-netizen/marathegaurav390-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Java Full Stack Developer
 
-Here are some ideas to get you started:
+Computer Science Graduate passionate about software development and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on Java Full Stack Development
+- 🌱 Learning Java, Spring Boot and Web Development
+- 💡 Interested in building real-world projects
+- 🎯 Goal: Become a Professional Software Developer
+
+---
+
+### 🛠️ Technical Skills
+
+- **Programming:** Java, C, C++
+- **Backend:** Spring Boot
+- **Database:** MySQL
+- **Frontend:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, Eclipse, VS Code
+
+---
+
+### 🚀 My Projects
+
+- Smart Parking Management System
+- Player Management System (C)
+- MySQL Assignments
+- Data Structures and Algorithms
+
+---
+
+### 🎯 Interests
+
+- Software Development
+- Learning New Technologies
+- Cricket
+- Gaming
+
+---
+
+### 📫 Connect With Me
+
+- GitHub: [@marathegaurav390-netizen](https://github.com/marathegaurav390-netizen)
+
+---
+
+⭐ Thanks for visiting my profile!
