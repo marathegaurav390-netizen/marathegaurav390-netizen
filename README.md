@@ -13,11 +13,11 @@ Computer Science Graduate passionate about software development and learning new
 
 ### 🛠️ Technical Skills
 
-- **Programming:** Java, C, C++
+- **Programming:** Java, C
 - **Backend:** Spring Boot
 - **Database:** MySQL
 - **Frontend:** HTML, CSS, JavaScript
-- **Tools:** Git, GitHub, Eclipse, VS Code
+- **Tools:** Git, GitHub, Eclipse, VS Code, IntelliJ IDEA
 - ### 💻 Languages and Tools
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -52,7 +52,7 @@ Computer Science Graduate passionate about software development and learning new
 ### 📫 Connect With Me
 
 - GitHub: [@marathegaurav390-netizen](https://github.com/marathegaurav390-netizen)
-
+- LinkedIn: [Gaurav Marathe](https://www.linkedin.com/in/gaurav-marathe-0163a9244/)
 ---
 
 ⭐ Thanks for visiting my profile!
