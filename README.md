@@ -13,7 +13,7 @@ Computer Science Graduate passionate about software development and learning new
 
 ### 🛠️ Technical Skills
 
-- **Programming:** Java, C
+- **Programming:** Java, C, C++
 - **Backend:** Spring Boot
 - **Database:** MySQL
 - **Frontend:** HTML, CSS, JavaScript
