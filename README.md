@@ -56,3 +56,12 @@ Computer Science Graduate passionate about software development and learning new
 ---
 
 ⭐ Thanks for visiting my profile!
+---
+
+### 📊 GitHub Stats
+
+![Gaurav's GitHub stats](https://github-readme-stats.vercel.app/api?username=marathegaurav390-netizen&show_icons=true&theme=tokyonight)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=marathegaurav390-netizen&layout=compact&theme=tokyonight)
